@@ -1,3 +1,4 @@
+## Link youtube mới do link trong file word bị lỗi vì dài và nặng ạ: https://youtu.be/DZG_8LraN2Q
 1.1. Cấu hình 4 Card mạng trên pfSense
 Interface	VirtualBox Mode	Subnet / IP	Vai trò
 WAN (em0)	NAT Network (LAB6-WAN)	DHCP (192.168.250.x)	Kết nối Internet
